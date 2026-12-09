@@ -1,4 +1,4 @@
-# Medical Report Explainer
+# ChatMyReport-Medical Report Explainer
 
 A FastAPI-based medical report question-answering app that lets users upload a PDF medical report, indexes it into Pinecone with HuggingFace embeddings, and answers natural-language questions with a Groq-hosted LLM through a retrieval-augmented generation (RAG) pipeline.[1]
 
